@@ -21,6 +21,11 @@ You can find my personal notes on devlopment at the bottom of this page along. I
     3. `npm install`
     4. `ng serve`
 
+##Cordova Plugins used
+<a href='https://ionicframework.com/docs/native/flashlight'>Flashlight plugin</a>
+<a href='https://ionicframework.com/docs/native/geolocation'>Geolocation plugin</a>
+<a href='https://ionicframework.com/docs/native/calendar'>Calender plugin</a>
+
 ## 🔧 Technologies & Tools:
 
 ![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
