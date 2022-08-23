@@ -1,6 +1,4 @@
 <img src="https://komconsultants.com/wp-content/uploads/2015/04/ATU-Logo-wide.jpg" width="250px"/> <br/>
-# Home
-_Caolán Maguire edited this page on 23/08/2022_
 
 <hr>
 
