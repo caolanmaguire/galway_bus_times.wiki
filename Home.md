@@ -21,10 +21,10 @@ You can find my personal notes on devlopment at the bottom of this page along. I
     3. `npm install`
     4. `ng serve`
 
-##Cordova Plugins used
-<a href='https://ionicframework.com/docs/native/flashlight'>Flashlight plugin</a>
-<a href='https://ionicframework.com/docs/native/geolocation'>Geolocation plugin</a>
-<a href='https://ionicframework.com/docs/native/calendar'>Calender plugin</a>
+## Cordova Plugins used
+1. <a href='https://ionicframework.com/docs/native/flashlight'>Flashlight plugin</a>
+2. <a href='https://ionicframework.com/docs/native/geolocation'>Geolocation plugin</a>
+3. <a href='https://ionicframework.com/docs/native/calendar'>Calender plugin</a>
 
 ## 🔧 Technologies & Tools:
 
